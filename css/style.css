@@ -1,0 +1,285 @@
+
+.mynav .navbar-nav .nav-link{
+color: #FFF !important;
+}
+.mynav .nav-link.active{
+   position: relative;
+}
+.mynav .nav-link.active::after{
+   content: "";
+   width: 100%;
+   height: 1.5px;
+   position: absolute;
+   bottom: 0;
+   left: 0;
+   background-color: #fff;
+
+}
+.mynav .nav-link{
+   position: relative;
+}
+.mynav .nav-link::after{
+   content: "";
+   width: 0%;
+   height: 1.5px;
+   position: absolute;
+   bottom: 0;
+   left: 0;
+   background-color: #fff;
+   transition: width 0.3s;
+}
+.mynav .nav-link:hover::after{
+   width: 100%;
+}
+
+
+
+
+.home{
+   background-image: linear-gradient(rgba(0,0,0,0.5) 100% 0%),url(../images/imgi_12_hero-bg.jpg) ;
+   min-height: 100vh;
+   width: 100%;
+   background-position: center;
+   background-size: cover;
+}
+.home .container-content .header-title{
+   color: #fff;
+}
+.home .container-content .header-title h1{
+   font-size: 72px;
+  font-weight: 700;
+}
+.home .container-content .header-title span{
+
+   font-size: 48px;
+   font-weight: 700;
+}
+
+
+
+
+
+.myabout .title-left{
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+   font-size: 28px;
+}
+
+
+
+.myabout .title-left{
+   position: relative;
+}
+.myabout .title-left::after{
+    content: "";
+   width: 25%;
+   height: 3px;
+   position: absolute;
+   bottom: 0;
+   left: 0;
+   background-color: #09c;
+}
+
+
+
+
+.myabout .title-s{
+   font-weight: bold;
+}
+
+
+
+
+
+.myservices .services h5{
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+   font-size: 48px;
+   font-weight: bold;
+}
+
+.line-mf {
+    width: 40px;
+    height: 5px;
+    background-color: #0078ff;
+    margin: 0 auto;
+   }
+
+.myservices .service-ico{
+   margin: 10px;
+ 
+}
+
+.myservices .ico-circle{
+    
+  padding: 20px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 10px #0078ff;
+     font-size: 45px;
+   line-height: 1.5;
+}
+
+
+
+
+
+
+
+
+.mycounter{
+   
+   background-image:linear-gradient(rgba(0,0,255,0.6) 0% 100%) ,url(../images/imgi_11_post-3.jpg);
+   min-height: 50vh;
+   background-position: center;
+   background-position: fixed;
+}
+
+
+
+
+.mycounter .counter-ico span{
+   padding: 10px;
+   border-radius: 50%;
+    box-shadow: 0 0 0 10px  #CDE1F8;
+   font-size: 48px;
+}
+
+
+
+
+
+.mywork .w-ctegory{
+   font-size: 15px;
+   color: #0078ff;
+}
+.mywork .work-content{
+   position: relative;
+}
+
+.mywork .w-like{
+font-size: 30px;
+display: flex;
+flex-wrap: wrap;
+justify-content: end;
+align-items: center;
+
+}
+
+.mywork .work-img img{
+    transition: all 1s;
+
+}
+.mywork .work-img img:hover{
+   transform: scale(1.2);
+}
+
+.mywork .work-img img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+
+
+
+.mycarousel{
+      background-image:linear-gradient(rgba(0,0,255,0.6) 0% 100%) ,url(../images/imgi_14_overlay-bg.jpg);
+      min-height: 80vh;
+      width: 100%;
+      background-position: center;
+      background-size: cover;
+}
+
+.mycarousel .car .car-img img{
+   width: 150px;
+   height: 150px;
+   border-radius: 50%;
+
+}
+.mycarousel .carousel-indicators [data-bs-target]{
+   width: 15px;
+   height: 15px;
+   border-radius: 50%;
+   background-color: #CDE1F8;
+}
+
+
+
+
+
+
+.myblog .avatar{
+   width: 30px;
+   height: 30px;
+   margin: 10px;
+}
+.myblog .card{
+   position: relative;
+}
+
+.myblog .category{
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%,50%);
+   border:40px #0078ff;
+   background-color: #0078ff;
+   padding: 5px;
+}
+.myblog .post-author a{
+   text-decoration: none ;
+   color: black;
+}
+.myblog .post-author:hover a{
+   color: #0078ff;
+}
+.myblog .card-body:hover a{
+   color: #0078ff;
+}
+
+
+
+
+
+
+
+.mycontact{
+
+      background-image:linear-gradient(rgba(0,0,255,0.6) 0% 100%) ,url(../images/imgi_14_overlay-bg.jpg);
+      min-height: 100vh;
+      width: 100%;
+      background-position: center;
+      background-size: cover;
+   
+}
+.mycontact .title-box-2{
+   position: relative
+};
+
+.mycontact .line-contact::after{
+   content: "";
+   width: 40px;
+   height: 3px;
+   position: absolute;
+   top: 0;
+   left: 0;
+   background-color: #0078ff;
+
+}
+
+.mycontact .socials .ico-circle{
+       height: 20px;
+    width: 20px;
+    font-size: 2rem;
+    box-shadow: rgb(0, 120, 255) 0px 0px 0px 3px;
+    border-radius: 50%;
+    margin: 0px 15px 0px 0px;
+    transition: 500ms;
+}
+.mycontact .socials .ico-circle:hover{
+       background-color: #0078ff;
+    color: #fff;
+    box-shadow: 0 0 0 3px #cde1f8;
+    transition: all 500ms 
+ease;
+}
